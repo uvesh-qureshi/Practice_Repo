@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body >
+    <table border="1px">
+        <tr>
+            <td>Employee ID</td>
+            <td>Employee Name</td>
+            <td>Employee Email</td>
+            <td>Employee Contact</td>
+            <td>Actions </td>
+        </tr>
+        <tbody>
+            {% for employees in uvesh %}
+            <tr>
+                <td>{{employees.eid}}</td>
+                <td>{{employees.ename}}</td>
+                <td>{{employees.eemail}}</td>
+                <td>{{employees.econtact}}</td>
+                           
+                <td>
+                    
+                 <a href="/edit/{{employee.id}}">Edit</a>
+                 <a href="/delete/{{employee.id}}">Delete</a>
+                </td>
+
+                
+            </tr>
+            {% endfor %}
+
+        </tbody>
+        
+    </table>
+    
+</body>
+</html>

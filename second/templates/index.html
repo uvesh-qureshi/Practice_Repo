@@ -1,17 +1,22 @@
+{% extends 'base.html' %}
 {% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% block body %}
+<style>
+    .one{
+    background-image: url("{% static 'image/1image.jpg.jpg' %}");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+}
+
+</style>
+
+<div class="one">
+
+</div>
 
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
-</head>
-<body>
-  
-    
-    <h2 class="second">This is a index page</h2>
-</body>
-</html>
+
+{% endblock  %}

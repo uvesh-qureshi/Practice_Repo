@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <table width="100%" cellpadding="10px">
+        <tr height="100px" style="background-color: gray;">
+             <th>
+<table width="100%" cellpadding="10px">
+                <tr>
+                    <td><a href="">Index</a></td>
+                    <td><a href="{% url 'about' %}">About</a></td>
+                    <td><a href="{% url 'contact' %}">Contact</a></td>
+                    <td> <a href="{% url 'service' %}">Service</a></td>
+                </tr>
+                </table>
+             </th>
+        </tr>
+
+        <tr>
+
+             <th>
+   {% block body %}
+
+            {% endblock %}
+
+            </th>
+         
+           
+        </tr>
+        <tr style="background-color: black;"  height="100px">
+            <th>
+<h1 style="background-color: white;">this is a foolter page</h1>
+            </th>
+        </tr>
+    </table>
+   
+</body>
+</html>

@@ -19,9 +19,11 @@ from django.urls import path
 from second import views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('index/',views.index),
-    path('contact/', views.contact),
-    path('logic/',views.logic),
-    path('about/',views.about)
+    path('index/',views.index,name='index'),
+    path('contact/', views.contact,name='contact'),
+    path('service/',views.service,name='service'),
+    path('show/',views.show,name='show'),
+
+    path('about/',views.about,name='about')
     
 ]
